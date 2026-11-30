@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.6](https://github.com/sondresjolyst/nstuning-app/compare/v1.9.5...v1.9.6) (2026-11-30)
+
+
+### Dependencies
+
+* **docker:** update node from e6bedef to abe7e5a ([13ef85b](https://github.com/sondresjolyst/nstuning-app/commit/13ef85bedb6dfe56c3e740cc302a6b75283830e4))
+
 ## [1.9.5](https://github.com/sondresjolyst/nstuning-app/compare/v1.9.4...v1.9.5) (2026-11-22)
 
 
