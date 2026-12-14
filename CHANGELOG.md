@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.9.7](https://github.com/sondresjolyst/nstuning-app/compare/v1.9.6...v1.9.7) (2026-12-13)
+
+
+### Dependencies
+
+* **docker:** update node from 26.14.0-slim to 26.15.0-slim ([0791558](https://github.com/sondresjolyst/nstuning-app/commit/07915587ba1503ab3e19c228b583a5be2a3bb10e))
+* **npm:** update @sjolystinnovation/app-kit from 1.8.0 to 1.11.0 ([e0f6ba6](https://github.com/sondresjolyst/nstuning-app/commit/e0f6ba64bdce0efbc1a01e9376d7cb9f3f4f78d8))
+* **npm:** update axios from 1.21.1 to 1.22.0 ([4da7072](https://github.com/sondresjolyst/nstuning-app/commit/4da7072be88c189aa09e745a416cfc2b3f0f2c72))
+* **npm:** update next from 16.4.6 to 16.5.0 ([4da7072](https://github.com/sondresjolyst/nstuning-app/commit/4da7072be88c189aa09e745a416cfc2b3f0f2c72))
+
 ## [1.9.6](https://github.com/sondresjolyst/nstuning-app/compare/v1.9.5...v1.9.6) (2026-12-06)
 
 
