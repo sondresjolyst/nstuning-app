@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.9.8](https://github.com/sondresjolyst/nstuning-app/compare/v1.9.7...v1.9.8) (2026-12-20)
+
+
+### Dependencies
+
+* **npm:** update @sjolystinnovation/app-kit from 1.11.0 to 1.12.0 ([c1e31d1](https://github.com/sondresjolyst/nstuning-app/commit/c1e31d169340ed2d63285ce2af75ac387c4e4602))
+* **npm:** update next from 16.5.0 to 16.5.1 ([375c3c1](https://github.com/sondresjolyst/nstuning-app/commit/375c3c1d5a95fe3486fb5e20033e6558b54393b7))
+
 ## [1.9.7](https://github.com/sondresjolyst/nstuning-app/compare/v1.9.6...v1.9.7) (2026-12-13)
 
 
