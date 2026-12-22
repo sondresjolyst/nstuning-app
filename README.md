@@ -48,7 +48,7 @@ nstuning-api must be running and reachable at `NEXT_PUBLIC_API_URL`.
 | Home | Marketing sections (hero, stats, images, calls to action), edited from the admin console |
 | Dyno runs | Documented runs with figures and a downloadable PDF report |
 | Contact | Enquiry form that emails NS Tuning |
-| Accounts | Register, sign in, profile, password reset |
+| Accounts | Sign in, profile, password reset. Admins invite new users |
 | Admin | Homepage sections, dyno runs, vehicle catalog (brand, model, variant, engine), branding, settings, users |
 
 Public pages are server rendered. Admin changes revalidate the affected pages on

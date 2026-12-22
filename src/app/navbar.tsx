@@ -74,14 +74,9 @@ export default function Navbar() {
                             <span>Sign out</span>
                         </button>
                     ) : (
-                        <>
-                            <Link href="/login" className={linkClass('/login')}>
-                                Sign in
-                            </Link>
-                            <Link href="/register" className="px-3 py-1.5 rounded-lg text-sm font-semibold bg-primary text-primary-foreground hover:brightness-95 transition">
-                                Create account
-                            </Link>
-                        </>
+                        <Link href="/login" className={linkClass('/login')}>
+                            Sign in
+                        </Link>
                     )}
                 </nav>
 
@@ -116,14 +111,9 @@ export default function Navbar() {
                             <span>Sign out</span>
                         </button>
                     ) : (
-                        <>
-                            <Link href="/login" onClick={close} className={`${linkClass('/login')} w-full`}>
-                                Sign in
-                            </Link>
-                            <Link href="/register" onClick={close} className="px-3 py-1.5 rounded-lg text-sm font-semibold bg-primary text-primary-foreground hover:brightness-95 transition w-full text-center">
-                                Create account
-                            </Link>
-                        </>
+                        <Link href="/login" onClick={close} className={`${linkClass('/login')} w-full`}>
+                            Sign in
+                        </Link>
                     )}
                 </nav>
             )}
