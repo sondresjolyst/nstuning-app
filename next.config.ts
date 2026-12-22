@@ -16,6 +16,6 @@ export default defineAppConfig({
 }, {
     // Accounts are created by admins now, so old sign-up links go to sign in.
     async redirects() {
-        return [{ source: '/register', destination: '/login', permanent: true }];
+        return [{ source: '/register', destination: '/login', permanent: false }];
     },
 });

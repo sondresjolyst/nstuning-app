@@ -58,7 +58,7 @@ export default function Navbar() {
                 </Link>
 
                 {/* Desktop nav */}
-                <nav className="hidden md:flex items-center gap-1">
+                <nav aria-label="Main" className="hidden md:flex items-center gap-1">
                     {links.map(l => (
                         <Link key={l.href} href={l.href} className={linkClass(l.href)}>
                             {l.label}
@@ -93,7 +93,7 @@ export default function Navbar() {
 
             {/* Mobile menu */}
             {open && (
-                <nav className="md:hidden border-t border-gray-200 bg-white px-4 py-2 flex flex-col gap-1">
+                <nav aria-label="Mobile" className="md:hidden border-t border-gray-200 bg-white px-4 py-2 flex flex-col gap-1">
                     {links.map(l => (
                         <Link key={l.href} href={l.href} onClick={close} className={`${linkClass(l.href)} w-full`}>
                             {l.label}
