@@ -13,4 +13,9 @@ export default defineAppConfig({
             { key: 'Content-Security-Policy', value: "frame-ancestors 'self'" },
         ],
     }],
+}, {
+    // Accounts are created by admins now, so old sign-up links go to sign in.
+    async redirects() {
+        return [{ source: '/register', destination: '/login', permanent: false }];
+    },
 });

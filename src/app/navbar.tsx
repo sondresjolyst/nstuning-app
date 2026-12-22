@@ -58,7 +58,7 @@ export default function Navbar() {
                 </Link>
 
                 {/* Desktop nav */}
-                <nav className="hidden md:flex items-center gap-1">
+                <nav aria-label="Main" className="hidden md:flex items-center gap-1">
                     {links.map(l => (
                         <Link key={l.href} href={l.href} className={linkClass(l.href)}>
                             {l.label}
@@ -74,14 +74,9 @@ export default function Navbar() {
                             <span>Sign out</span>
                         </button>
                     ) : (
-                        <>
-                            <Link href="/login" className={linkClass('/login')}>
-                                Sign in
-                            </Link>
-                            <Link href="/register" className="px-3 py-1.5 rounded-lg text-sm font-semibold bg-primary text-primary-foreground hover:brightness-95 transition">
-                                Create account
-                            </Link>
-                        </>
+                        <Link href="/login" className={linkClass('/login')}>
+                            Sign in
+                        </Link>
                     )}
                 </nav>
 
@@ -98,7 +93,7 @@ export default function Navbar() {
 
             {/* Mobile menu */}
             {open && (
-                <nav className="md:hidden border-t border-gray-200 bg-white px-4 py-2 flex flex-col gap-1">
+                <nav aria-label="Mobile" className="md:hidden border-t border-gray-200 bg-white px-4 py-2 flex flex-col gap-1">
                     {links.map(l => (
                         <Link key={l.href} href={l.href} onClick={close} className={`${linkClass(l.href)} w-full`}>
                             {l.label}
@@ -116,14 +111,9 @@ export default function Navbar() {
                             <span>Sign out</span>
                         </button>
                     ) : (
-                        <>
-                            <Link href="/login" onClick={close} className={`${linkClass('/login')} w-full`}>
-                                Sign in
-                            </Link>
-                            <Link href="/register" onClick={close} className="px-3 py-1.5 rounded-lg text-sm font-semibold bg-primary text-primary-foreground hover:brightness-95 transition w-full text-center">
-                                Create account
-                            </Link>
-                        </>
+                        <Link href="/login" onClick={close} className={`${linkClass('/login')} w-full`}>
+                            Sign in
+                        </Link>
                     )}
                 </nav>
             )}

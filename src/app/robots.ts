@@ -5,7 +5,7 @@ export const dynamic = 'force-dynamic';
 
 export default function robots() {
     return site.robots({
-        privatePaths: ['/admin', '/profile', '/login', '/register', '/reset-password'],
+        privatePaths: ['/admin', '/profile', '/login', '/reset-password'],
         privateRootPaths: ['/api/'],
     });
 }
