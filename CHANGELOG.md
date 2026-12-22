@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.0](https://github.com/sondresjolyst/nstuning-app/compare/v1.9.8...v1.10.0) (2026-12-22)
+
+
+### Features
+
+* **auth:** remove public sign-up ([#310](https://github.com/sondresjolyst/nstuning-app/issues/310)) ([9cefcda](https://github.com/sondresjolyst/nstuning-app/commit/9cefcdaa2d2ec7f6344d0f23273ce3a2b1b3dc84))
+
 ## [1.9.8](https://github.com/sondresjolyst/nstuning-app/compare/v1.9.7...v1.9.8) (2026-12-20)
 
 
