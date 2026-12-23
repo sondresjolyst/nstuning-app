@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.1](https://github.com/sondresjolyst/nstuning-app/compare/v1.10.0...v1.10.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update es-toolkit to 1.54.0 ([#312](https://github.com/sondresjolyst/nstuning-app/issues/312)) ([dc2d328](https://github.com/sondresjolyst/nstuning-app/commit/dc2d3286d98c254c0f4457f51c85d0d58f11c503))
+
 ## [1.10.0](https://github.com/sondresjolyst/nstuning-app/compare/v1.9.8...v1.10.0) (2026-12-22)
 
 
