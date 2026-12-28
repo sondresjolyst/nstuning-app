@@ -21,6 +21,7 @@ const stored = {
     postalCode: '4355',
     addressLocality: 'Kvernaland',
     addressRegion: '',
+    addressCountry: '',
     publicEmail: '',
     publicPhone: '',
 };
