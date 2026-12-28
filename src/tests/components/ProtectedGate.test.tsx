@@ -28,11 +28,11 @@ describe('ProtectedGate', () => {
         expect(screen.queryByText('admin work')).not.toBeInTheDocument();
     });
 
-    it('sends a signed-out visitor to /login', () => {
+    it('sends a signed-out visitor to /login once the server confirms it', async () => {
         setSession(null);
         render(gate());
 
-        expect(navigation.router.replace).toHaveBeenCalledWith('/login');
+        await vi.waitFor(() => expect(navigation.router.replace).toHaveBeenCalledWith('/login'));
     });
 
     it('renders the page for a healthy session', () => {
