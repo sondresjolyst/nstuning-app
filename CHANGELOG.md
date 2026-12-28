@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.10.2](https://github.com/sondresjolyst/nstuning-app/compare/v1.10.1...v1.10.2) (2026-12-28)
+
+
+### Dependencies
+
+* **docker:** update node from 26.15.0-slim to 26.15.1-slim ([f23ee14](https://github.com/sondresjolyst/nstuning-app/commit/f23ee14da9480f8d9198ffcb4fa3742adb775c3d))
+* **npm:** update @sjolystinnovation/app-kit from 1.12.0 to 1.15.0 ([c9b14fb](https://github.com/sondresjolyst/nstuning-app/commit/c9b14fbff9ee37fb8c76abfff3331cf3a6e1405d))
+* **npm:** update next from 16.5.1 to 16.5.3 ([5fa8f48](https://github.com/sondresjolyst/nstuning-app/commit/5fa8f48ff87a29f11d512b4a24d2c8197086a59c))
+
 ## [1.10.1](https://github.com/sondresjolyst/nstuning-app/compare/v1.10.0...v1.10.1) (2026-12-23)
 
 
